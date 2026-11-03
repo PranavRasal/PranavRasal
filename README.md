@@ -1,4 +1,5 @@
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/eeb03661-21d0-4e95-8c6e-b96d0478ab00" />
+<img width="1681" height="936" alt="White Hoodie Coding Workspace" src="https://github.com/user-attachments/assets/5a2891da-85bc-4f22-b267-4261928ac810" />
+
 
 
 
