@@ -1,4 +1,4 @@
-<img width="551" height="305" alt="Night Coding Through Changing Seasons (1 5x)" src="https://github.com/user-attachments/assets/6624cd4f-aac1-44d7-84b7-e587f5f04628" />
+
 <img width="1681" height="936" alt="White Hoodie Coding Workspace" src="https://github.com/user-attachments/assets/5a2891da-85bc-4f22-b267-4261928ac810" />
 
 
