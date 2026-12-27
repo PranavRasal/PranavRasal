@@ -1,3 +1,4 @@
+<img width="551" height="305" alt="Night Coding Through Changing Seasons (1 5x)" src="https://github.com/user-attachments/assets/6624cd4f-aac1-44d7-84b7-e587f5f04628" />
 <img width="1681" height="936" alt="White Hoodie Coding Workspace" src="https://github.com/user-attachments/assets/5a2891da-85bc-4f22-b267-4261928ac810" />
 
 
@@ -7,8 +8,8 @@
 <h1 align="center">Hi 👋, I’m Pranav Rasal</h1>
 <h3 align="center">Software Engineer | JavaScript & Web Application Developer</h3>
 
-<img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/212750672-2f3f2b50-c84f-4ed8-a60a-849ae69ff9df.gif" />
 
+<img width="551" height="305" alt="Night Coding Through Changing Seasons (1 5x)" src="https://github.com/user-attachments/assets/6624cd4f-aac1-44d7-84b7-e587f5f04628" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=PranavRasal&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
 
