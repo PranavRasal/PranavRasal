@@ -12,15 +12,28 @@
 
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=PranavRasal&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
-<img width="551" height="305" alt="Night Coding Through Changing Seasons (1 5x)" src="https://github.com/user-attachments/assets/6624cd4f-aac1-44d7-84b7-e587f5f04628" />
 
-- 🌱 Currently strengthening knowledge in Data Structures & Algorithms.
+<table>
+  <tr>
+    <td width="55%" valign="middle">
 
-- 💬 Experienced with React, Node.js, JavaScript, and scalable web applications.
+## 👋 About Me
 
-- 📫 Contact: pranavrasal19@gmail.com
+- 💻 Full-Stack Developer passionate about building scalable web applications using **React.js, Node.js, Express.js, and MongoDB**.
+- 🧠 Strengthening problem-solving skills through **Data Structures & Algorithms** using C++.
+- 🚀 Interested in **Backend Development, System Design, and building impactful projects**.
+- 📫 Reach me at: **[pranavrasal19@gmail.com](mailto:pranavrasal19@gmail.com)**
 
-- ⚡ I enjoy solving technical challenges through collaborative problem solving.
+
+    </td>
+    <td width="45%" align="center">
+     <img  height="336" alt="Cozy Seasonal Typing Animation Grid" src="https://github.com/user-attachments/assets/e3f1cf8e-9c45-4ca0-a27a-998c217140cc" />
+
+
+    </td>
+  </tr>
+</table>
+
 
 <h3 align="left">Connect with me</h3>
 <p align="left">
