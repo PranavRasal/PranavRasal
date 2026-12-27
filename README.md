@@ -9,10 +9,10 @@
 <h3 align="center">Software Engineer | JavaScript & Web Application Developer</h3>
 
 
-<img width="551" height="305" alt="Night Coding Through Changing Seasons (1 5x)" src="https://github.com/user-attachments/assets/6624cd4f-aac1-44d7-84b7-e587f5f04628" />
+
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=PranavRasal&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> </p>
-
+<img width="551" height="305" alt="Night Coding Through Changing Seasons (1 5x)" src="https://github.com/user-attachments/assets/6624cd4f-aac1-44d7-84b7-e587f5f04628" />
 
 - 🌱 Currently strengthening knowledge in Data Structures & Algorithms.
 
